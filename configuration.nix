@@ -98,6 +98,7 @@
     # apps
     spotify
     libreoffice-qt
+    obsidian
 
     # dicionários do libreoffice
     (hunspell.withDicts (dicts: with hunspellDicts; [
