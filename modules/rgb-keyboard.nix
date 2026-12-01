@@ -111,7 +111,7 @@ in
 
       # executa o script
       ExecStart =
-        "${pythonWithEvdev}/bin/python3 /etc/scrolllock-rgb.py";
+        "${pythonWithEvdev}/bin/python3 /etc/rgb-keyboard.py";
 
       # reinicia automaticamente em caso de encerramento
       Restart = "always";
