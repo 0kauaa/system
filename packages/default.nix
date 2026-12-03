@@ -4,6 +4,11 @@
 { pkgs }:
 
 {
+  # duckstation
+  duckstation = import ./duckstation.nix {
+    inherit pkgs;
+  };
+
   # opencode
   opencode-automatico = import ./opencode.nix {
     inherit pkgs;
