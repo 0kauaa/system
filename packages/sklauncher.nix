@@ -72,7 +72,7 @@ EOF
 
   # metadados do pacote
   meta = with pkgs.lib; {
-    description = "Unofficial community Minecraft launcher";
+    description = "launcher do mine";
     homepage = "https://skmedix.pl/";
     license = licenses.unfree;
     mainProgram = "sklauncher";
