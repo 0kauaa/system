@@ -100,6 +100,7 @@
     spotify
     libreoffice-qt
     obsidian
+    pcsx2
 
     # dicionários do libreoffice
     (hunspell.withDicts (dicts: with hunspellDicts; [
