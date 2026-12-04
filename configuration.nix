@@ -111,22 +111,6 @@
     ]))
   ];
 
-  # overlay para corrigir o vscode
-  nixpkgs.overlays = [
-    (final: prev: {
-      vscode = prev.vscode.overrideAttrs (old: {
-        postPatch = builtins.replaceStrings
-          [
-            "resources/app/node_modules/@vscode/ripgrep/bin/rg"
-          ]
-          [
-            "resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64/rg"
-          ]
-          (old.postPatch or "");
-      });
-    })
-  ];
-
   # configurações do Nix
   nix.settings.experimental-features = [
     "nix-command"
@@ -136,7 +120,7 @@
   nixpkgs.config.allowUnfree = true;
 
   nixpkgs.config.permittedInsecurePackages = [
-    "electron-41.10.7"
+    "electron-42.11.18"
   ];
 
   # fontes
