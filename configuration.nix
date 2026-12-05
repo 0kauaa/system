@@ -101,6 +101,7 @@
     libreoffice-qt
     obsidian
     pcsx2
+    rpcs3
 
     # dicionários do libreoffice
     (hunspell.withDicts (dicts: with hunspellDicts; [
